@@ -1,0 +1,13 @@
+{
+    "parameters": {
+        "q0" : 0.323,
+        "q1":-0.298,
+        "v0": 0,
+        "v1": 0,
+        "vmax": 0.1,
+        "amax": 0.6,
+        "jmax": 1},
+    "inputs": null,
+    "outputs": {"path": "./result", "filenames": ["test.jpg"]},
+    "model_flag": "0"
+}
